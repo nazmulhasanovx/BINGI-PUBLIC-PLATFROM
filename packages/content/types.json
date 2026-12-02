@@ -1445,6 +1445,55 @@
    ]
   },
   {
+   "type": "legal_page",
+   "kind": "collection",
+   "key": "legal",
+   "module": "M24",
+   "label": {
+    "bn": "লিগ্যাল পেজ",
+    "en": "Legal pages"
+   },
+   "titleField": "title",
+   "fields": [
+    {
+     "name": "slug",
+     "type": "enum",
+     "required": true,
+     "options": [
+      "privacy",
+      "terms",
+      "refund"
+     ],
+     "help": {
+      "bn": "কোন পেজ: /legal/privacy, /legal/terms, /legal/refund",
+      "en": "Which page: /legal/privacy, /legal/terms, /legal/refund"
+     }
+    },
+    {
+     "name": "title",
+     "type": "l",
+     "required": true
+    },
+    {
+     "name": "updated",
+     "type": "date",
+     "help": {
+      "bn": "শেষ কবে বদলেছে — পেজে দেখায়",
+      "en": "Last changed on — shown on the page"
+     }
+    },
+    {
+     "name": "body",
+     "type": "blocks",
+     "required": true,
+     "help": {
+      "bn": "আইনজীবী দেখে দেওয়া চূড়ান্ত লেখা",
+      "en": "The final text, after legal review"
+     }
+    }
+   ]
+  },
+  {
    "type": "solution",
    "kind": "collection",
    "key": "solutions",

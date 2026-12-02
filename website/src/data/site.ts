@@ -3,9 +3,9 @@ import { pick } from './content'
 export const site = pick('site', {
   company: 'BinGi Technologies',
   parent: 'NEONECY',
-  phone: '01624127562',
-  phoneIntl: '+8801624127562',
-  whatsapp: 'https://wa.me/8801624127562',
+  phone: '01313673665',
+  phoneIntl: '+8801313673665',
+  whatsapp: 'https://wa.me/8801313673665',
   address: { bn: 'লেভেল 11, মেডোনা টাওয়ার, 28 মহাখালী সি/এ, ঢাকা 1213', en: 'Level 11, Medona Tower, 28 Mohakhali C/A, Dhaka 1213' },
   hmsLogin: 'https://hms.bingi.app/login',
   hmsRegister: 'https://hms.bingi.app/register',

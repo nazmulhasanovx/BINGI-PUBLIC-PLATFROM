@@ -22,6 +22,7 @@ M=[
  ("M16",L("FAQ","FAQ"),VE,None),
  ("M17",L("চেঞ্জলগ","Changelog"),VE,None),
  ("M18",L("ক্যারিয়ার","Careers"),VE,None),
+ ("M24",L("লিগ্যাল পেজ","Legal pages"),VE,L("প্রাইভেসি, শর্তাবলি, রিফান্ড","Privacy, Terms, Refund")),
  ("M19",L("মিডিয়া","Media library"),VE,L("এডিট = আপলোড ও মুছা","Edit = upload and delete")),
  ("M20",L("পাবলিশ ও হিস্টরি","Publish & history"),VE,L("দেখা = বাকি বদল ও হিস্টরি · এডিট = পাবলিশ ও আগের ভার্সনে ফেরা","View = pending and history · Edit = publish and roll back")),
  ("M21",L("ইউজার ও রোল","Users & roles"),VE,L("এডিট = ইউজার ইনভাইট, রোল বানানো","Edit = invite users, build roles")),

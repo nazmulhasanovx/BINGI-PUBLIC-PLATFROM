@@ -33,6 +33,7 @@ Field types: `string` one line · `text` multi-line · `l` bilingual line {bn,en
 | `faq` | collection | `faqs` | M16 | FAQ | — |
 | `changelog` | collection | `changes` | M17 | Changelog | — |
 | `career_team` | collection | `roles` | M18 | Careers | — |
+| `legal_page` | collection | `legal` | M24 | Legal pages | — |
 | `solution` | collection | `solutions` | M06 | Solution pages | — |
 
 ## `site` — Site settings
@@ -313,6 +314,15 @@ Field types: `string` one line · `text` multi-line · `l` bilingual line {bn,en
 |---|---|---|---|
 | `team` | l | yes |  |
 | `titles` | llist | yes |  |
+
+## `legal_page` — Legal pages
+
+| Field | Type | Required | Notes |
+|---|---|---|---|
+| `slug` | enum | yes | options: privacy, terms, refund · Which page: /legal/privacy, /legal/terms, /legal/refund |
+| `title` | l | yes |  |
+| `updated` | date |  | Last changed on — shown on the page |
+| `body` | blocks | yes | The final text, after legal review |
 
 ## `solution` — Solution pages
 
