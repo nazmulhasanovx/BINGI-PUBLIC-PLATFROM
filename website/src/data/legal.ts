@@ -13,19 +13,47 @@ export const legalPending: L = { bn: 'চূড়ান্ত লেখা আ�
 
 const UPDATED = '2026-11-22'
 type Sec = { h: L; p?: L; list?: L[] }
-const written: Record<LegalSlug, { title: L; intro: L; secs: Sec[] }> = {
+const written: Record<LegalSlug, { updated?: string; title: L; intro: L; secs: Sec[] }> = {
   privacy: {
+    updated: '2026-12-02',
     title: { bn: 'প্রাইভেসি পলিসি', en: 'Privacy Policy' },
-    intro: { bn: 'এই পলিসি BinGi-র এই ওয়েবসাইট নিয়ে। BinGi HMS-এর ভেতরে আপনার হোটেলের ডেটা আপনার সার্ভিস চুক্তি অনুযায়ী চলে।', en: 'This policy covers this BinGi website. Your hotel’s data inside BinGi HMS is covered by your service agreement.' },
+    intro: { bn: 'BinGi চালায় NEONECY। এই পলিসি শুধু এই ওয়েবসাইট (technology.bingi.com.bd) নিয়ে: আমরা কী তথ্য নিই, কেন নিই, কতদিন রাখি আর আপনি কী করতে পারেন। BinGi HMS, অ্যাপ বা মার্কেটপ্লেসের ভেতরে আপনার হোটেলের ডেটা আপনার সার্ভিস চুক্তি অনুযায়ী চলে।', en: 'BinGi is run by NEONECY. This policy covers only this website (technology.bingi.com.bd): what we collect, why, how long we keep it and what you can do. Your hotel’s data inside BinGi HMS, the apps or the marketplace is covered by your service agreement.' },
     secs: [
       { h: { bn: 'আমরা যা সংগ্রহ করি', en: 'What we collect' }, list: [
-        { bn: 'ডেমো বা যোগাযোগ ফর্মে আপনি যা লেখেন: নাম, প্রপার্টির নাম, ফোন, ইমেইল (দিলে) আর মেসেজ — সাথে কোন পেজ থেকে পাঠালেন।', en: 'What you type in the demo or contact form: name, property name, phone, email (if given) and message — plus the page you sent it from.' },
-        { bn: 'ভিজিটের হিসাব: কোন পেজ দেখা হলো, কোন সাইট থেকে এলেন, ডিভাইসের ধরন আর দেশ। আপনার IP ঠিকানা বা ব্রাউজারের তথ্য জমা হয় না — শুধু একটা কোড, যা প্রতিদিন বদলায়।', en: 'Visit counts: pages viewed, the site you came from, device type and country. Your IP address and browser details are not stored — only a code that changes every day.' },
+        { bn: 'ডেমো বা যোগাযোগ ফর্মে আপনি যা দেন: আপনার নাম, প্রপার্টির নাম, ফোন নম্বর, আর দিলে প্রপার্টির ধরন, রুম সংখ্যা ও কখন কল করলে সুবিধা। সাথে থাকে কোন পেজ থেকে পাঠালেন আর কোন ক্যাম্পেইন লিংক থেকে এসেছিলেন।', en: 'What you give in the demo or contact form: your name, property name and phone number, and if you add them, property type, number of rooms and a good time to call. With it we keep the page you sent it from and the campaign link you arrived by.' },
+        { bn: 'ভিজিটের হিসাব: কোন পেজ দেখা হলো, কোন সাইট থেকে এলেন, ডিভাইসের ধরন (মোবাইল, ট্যাবলেট, কম্পিউটার), দেশ আর ভাষা। ডেমো ফর্ম খোলা বা WhatsApp বোতামে চাপার মতো কয়েকটা কাজও গোনা হয়।', en: 'Visit counts: pages viewed, the site you came from, device type (mobile, tablet, computer), country and language. A few actions are counted too, such as opening the demo form or pressing a WhatsApp button.' },
+        { bn: 'আপনি ফোন বা WhatsApp-এ যোগাযোগ করলে আপনার নম্বর আর আপনি যা লেখেন বা বলেন।', en: 'If you call or message us on WhatsApp: your number and what you write or say.' },
       ] },
-      { h: { bn: 'কুকি', en: 'Cookies' }, p: { bn: 'আমাদের নিজের ভিজিট গণনায় কোনো কুকি লাগে না। Google বা Meta-র কুকি শুধু তখনই চালু হয় যখন আপনি ব্যানারে "রাজি" চাপেন। আপনার পছন্দ আর ভাষা ব্রাউজারেই থাকে।', en: 'Our own visit counting uses no cookies. Google or Meta cookies load only after you press “OK” on the banner. Your choice and your language stay in your browser.' } },
-      { h: { bn: 'যেভাবে ব্যবহার করি', en: 'How we use it' }, p: { bn: 'আপনার অনুরোধের উত্তর দিতে, ডেমো সাজাতে আর সাইট ভালো করতে। আমরা আপনার তথ্য বিক্রি করি না।', en: 'To answer your request, arrange a demo and improve the site. We do not sell your information.' } },
+      { h: { bn: 'আমরা যা সংগ্রহ করি না', en: 'What we do not collect' }, list: [
+        { bn: 'আপনার IP ঠিকানা বা ব্রাউজারের তথ্য জমা হয় না। ভিজিট গুনতে শুধু একটা কোড তৈরি হয়, যা প্রতিদিন বদলায়, তাই এক দিনের ভিজিট পরের দিনের সাথে মেলানো যায় না।', en: 'Your IP address and browser details are not stored. To count visits we make only a code that changes every day, so one day’s visits cannot be matched to the next.' },
+        { bn: 'এই ওয়েবসাইটে কোনো অ্যাকাউন্ট, পাসওয়ার্ড বা পেমেন্টের তথ্য নেওয়া হয় না।', en: 'This website takes no account, password or payment details.' },
+      ] },
+      { h: { bn: 'কুকি ও ব্রাউজারে রাখা তথ্য', en: 'Cookies and browser storage' }, list: [
+        { bn: 'আমাদের নিজের ভিজিট গণনায় কোনো কুকি লাগে না।', en: 'Our own visit counting uses no cookies.' },
+        { bn: 'Google Analytics বা Meta Pixel চালু থাকলে একটা ব্যানার দেখাবে। আপনি "রাজি" চাপলেই কেবল সেগুলো লোড হয়; "না" চাপলে হয় না।', en: 'If Google Analytics or Meta Pixel is switched on, you will see a banner. They load only after you press “OK”; if you press “No” they do not.' },
+        { bn: 'আপনার ভাষা, কুকির পছন্দ আর বন্ধ করা নোটিশ আপনার ব্রাউজারেই থাকে। ব্রাউজারের সাইট ডেটা মুছলে এগুলো মুছে যায়, আর ব্যানার আবার দেখাবে।', en: 'Your language, your cookie choice and a notice you closed are kept in your own browser. Clearing the site data in your browser removes them, and the banner will ask again.' },
+      ] },
+      { h: { bn: 'যেভাবে ব্যবহার করি', en: 'How we use it' }, list: [
+        { bn: 'আপনার অনুরোধের উত্তর দিতে, কল করতে আর ডেমো সাজাতে।', en: 'To answer your request, call you back and arrange a demo.' },
+        { bn: 'কোন পেজ কাজে লাগছে তা বুঝে সাইট ভালো করতে।', en: 'To see which pages help and improve the site.' },
+        { bn: 'আপনি রাজি হলে, Google বা Meta-র মাধ্যমে আমাদের বিজ্ঞাপন কতটা কাজ করছে তা মাপতে।', en: 'If you agreed, to measure how our ads perform through Google or Meta.' },
+      ] },
+      { h: { bn: 'কার সাথে শেয়ার হয়', en: 'Who we share it with' }, list: [
+        { bn: 'আমরা আপনার তথ্য বিক্রি করি না।', en: 'We do not sell your information.' },
+        { bn: 'ফর্মের তথ্য দেখে শুধু NEONECY-র সেই টিম সদস্যরা, যাদের কাজ আপনার সাথে যোগাযোগ করা। এটা আমাদের নিজস্ব সেলস টুলেও যেতে পারে।', en: 'Form details are seen only by the NEONECY team members whose job is to contact you. They may also be passed to our own sales tool.' },
+        { bn: 'যারা আমাদের হয়ে সাইট ও সার্ভার চালায়, তারা কেবল সেই কাজের প্রয়োজনে তথ্য পায়।', en: 'Companies that run the site and servers for us get information only as needed for that work.' },
+        { bn: 'আপনি কুকিতে রাজি হলে Google ও Meta তাদের নিজস্ব পলিসি অনুযায়ী তথ্য পায়।', en: 'If you agreed to cookies, Google and Meta receive information under their own policies.' },
+        { bn: 'আইন অনুযায়ী বাধ্য হলে আমরা তথ্য দিতে পারি।', en: 'We may give information when the law requires it.' },
+      ] },
       { h: { bn: 'কতদিন রাখি', en: 'How long we keep it' }, p: { bn: 'ভিজিটের বিস্তারিত 90 দিন পর মুছে যায়; শুধু দিনের মোট সংখ্যা থাকে। ফর্মের তথ্য থাকে যতদিন আপনার সাথে কথা চলছে, বা আপনি মুছতে বলা পর্যন্ত।', en: 'Visit details are deleted after 90 days; only daily totals remain. Form details are kept while we are in touch with you, or until you ask us to delete them.' } },
-      { h: { bn: 'আপনার অধিকার', en: 'Your choices' }, p: { bn: 'আপনার তথ্য দেখতে, ঠিক করতে বা মুছতে চাইলে নিচের ফোন বা WhatsApp-এ জানান।', en: 'To see, correct or delete your information, contact us on the phone or WhatsApp below.' } },
+      { h: { bn: 'যেভাবে নিরাপদ রাখি', en: 'How we protect it' }, p: { bn: 'ফর্মের তথ্য দেখতে লগইন লাগে, আর কে কী দেখতে পারবে তা ভূমিকা অনুযায়ী ঠিক করা। তালিকা ডাউনলোড করলে তার রেকর্ড থাকে। কোনো ব্যবস্থাই শতভাগ নিরাপদ নয়, তবে আমরা সমস্যা দেখলে দ্রুত ঠিক করি।', en: 'Seeing form details needs a login, and who can see what is set by role. Downloads of the list are recorded. No system is perfectly safe, but we fix problems quickly when we find them.' } },
+      { h: { bn: 'আপনার অধিকার', en: 'Your choices' }, list: [
+        { bn: 'আপনার তথ্য দেখতে, ঠিক করতে বা মুছতে চাইলে নিচের ফোন বা WhatsApp-এ জানান।', en: 'To see, correct or delete your information, contact us on the phone or WhatsApp below.' },
+        { bn: 'আমাদের কল বা মেসেজ আর না চাইলে একবার বললেই হবে।', en: 'If you no longer want our calls or messages, tell us once.' },
+        { bn: 'কুকির পছন্দ বদলাতে ব্রাউজারে এই সাইটের ডেটা মুছে দিন; ব্যানার আবার আসবে।', en: 'To change your cookie choice, clear this site’s data in your browser; the banner will come back.' },
+      ] },
+      { h: { bn: 'এই সাইট কাদের জন্য', en: 'Who this site is for' }, p: { bn: 'এই সাইট হোটেল, রিসোর্ট ও অন্য প্রপার্টির মালিক আর ম্যানেজারদের জন্য। শিশুদের জন্য নয়, আর আমরা জেনেশুনে শিশুদের তথ্য নিই না।', en: 'This site is for owners and managers of hotels, resorts and other properties. It is not meant for children, and we do not knowingly collect their information.' } },
+      { h: { bn: 'পলিসি বদলালে', en: 'Changes to this policy' }, p: { bn: 'পলিসি বদলালে এই পেজেই নতুন লেখা আর উপরের তারিখ বদলে দেব।', en: 'When this policy changes, we will update the text on this page and the date at the top.' } },
     ],
   },
   terms: {
@@ -51,7 +79,7 @@ const written: Record<LegalSlug, { title: L; intro: L; secs: Sec[] }> = {
 
 const defaults: LegalPage[] = legalOrder.map((slug) => {
   const d = written[slug]
-  return { slug, title: d.title, updated: UPDATED, body: [{ p: d.intro }, ...d.secs.flatMap((s): Block[] => [{ h: s.h }, ...(s.p ? [{ p: s.p }] : []), ...(s.list ? [{ list: s.list }] : [])])] }
+  return { slug, title: d.title, updated: d.updated ?? UPDATED, body: [{ p: d.intro }, ...d.secs.flatMap((s): Block[] => [{ h: s.h }, ...(s.p ? [{ p: s.p }] : []), ...(s.list ? [{ list: s.list }] : [])])] }
 })
 const published: LegalPage[] = pick('legal', [])
 
