@@ -76,6 +76,11 @@ T=[
  dict(type="changelog",kind="collection",key="changes",module="M17",label=L("চেঞ্জলগ","Changelog"),titleField="title",fields=[
    f("month","l",True),f("status","enum",True,options=["live","testing","soon"]),f("title","l",True),f("items","llist",True)]),
  dict(type="career_team",kind="collection",key="roles",module="M18",label=L("ক্যারিয়ার","Careers"),titleField="team",fields=[f("team","l",True),f("titles","llist",True)]),
+ dict(type="legal_page",kind="collection",key="legal",module="M24",label=L("লিগ্যাল পেজ","Legal pages"),titleField="title",fields=[
+   f("slug","enum",True,options=["privacy","terms","refund"],help=L("কোন পেজ: /legal/privacy, /legal/terms, /legal/refund","Which page: /legal/privacy, /legal/terms, /legal/refund")),
+   f("title","l",True),
+   f("updated","date",help=L("শেষ কবে বদলেছে — পেজে দেখায়","Last changed on — shown on the page")),
+   f("body","blocks",True,help=L("আইনজীবী দেখে দেওয়া চূড়ান্ত লেখা","The final text, after legal review"))]),
  dict(type="solution",kind="collection",key="solutions",module="M06",label=L("সলিউশন পেজ","Solution pages"),titleField="title",fields=[
    f("slug","string",True),f("type","enum",True,options=["home","guest","hotel","resort","group"]),f("title","l",True),f("intro","lt",True),f("runs","llist",True),f("modules","strlist",True),f("themes","strlist",True)]),
 ]

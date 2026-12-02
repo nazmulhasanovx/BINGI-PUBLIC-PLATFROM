@@ -221,6 +221,21 @@
    ]
   },
   {
+   "id": "M24",
+   "label": {
+    "bn": "লিগ্যাল পেজ",
+    "en": "Legal pages"
+   },
+   "levels": [
+    "view",
+    "edit"
+   ],
+   "hint": {
+    "bn": "প্রাইভেসি, শর্তাবলি, রিফান্ড",
+    "en": "Privacy, Terms, Refund"
+   }
+  },
+  {
    "id": "M19",
    "label": {
     "bn": "মিডিয়া",
@@ -303,6 +318,7 @@
     "M16": "edit",
     "M17": "edit",
     "M18": "edit",
+    "M24": "edit",
     "M19": "edit",
     "M20": "edit",
     "M21": "edit",

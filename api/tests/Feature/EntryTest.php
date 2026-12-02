@@ -120,3 +120,17 @@ describe('customer stories', function () {
         expect($this->getJson('/api/v1/public/content')->json('stories'))->toBe([]);
     });
 });
+
+it('keeps legal pages owner-only and publishes them under "legal"', function () {
+    $page = ['slug' => 'privacy', 'title' => ['bn' => 'প্রাইভেসি পলিসি', 'en' => 'Privacy Policy'], 'updated' => '2026-12-02',
+        'body' => [['h' => ['bn' => 'আমরা কী তথ্য নিই', 'en' => 'What we collect']], ['p' => ['bn' => 'নমুনা।', 'en' => 'Sample.']]]];
+    actAs('editor');
+    expect(collect($this->getJson('/api/v1/types')->json('types'))->pluck('type'))->not->toContain('legal_page');
+    $this->postJson('/api/v1/entries/legal_page', ['data' => $page])->assertForbidden();
+    actAs('owner');
+    $this->postJson('/api/v1/entries/legal_page', ['data' => ['slug' => 'cookies'] + $page])->assertStatus(422);
+    $this->postJson('/api/v1/entries/legal_page', ['data' => $page])->assertCreated();
+    $this->postJson('/api/v1/publish')->assertCreated();
+    $legal = $this->getJson('/api/v1/public/content')->json('legal');
+    expect($legal)->toHaveCount(1)->and($legal[0]['slug'])->toBe('privacy')->and($legal[0]['body'])->toHaveCount(2);
+});

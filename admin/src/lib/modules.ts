@@ -34,6 +34,8 @@ export const groups: Group[] = [
     { id: 'M16', path: '/content/faq', label: { bn: 'FAQ', en: 'FAQ' }, icon: 'CircleHelp', types: ['faq'] },
     { id: 'M17', path: '/content/changelog', label: { bn: 'চেঞ্জলগ', en: 'Changelog' }, icon: 'History', types: ['changelog'] },
     { id: 'M18', path: '/content/careers', label: { bn: 'ক্যারিয়ার', en: 'Careers' }, icon: 'Briefcase', types: ['career_team'] },
+    { id: 'M24', path: '/content/legal', label: { bn: 'লিগ্যাল পেজ', en: 'Legal pages' }, icon: 'Scale', types: ['legal_page'],
+      hint: { bn: 'প্রাইভেসি, শর্তাবলি, রিফান্ড — সাইটের /legal পেজের লেখা। বদলানোর আগে আইনজীবীকে দেখিয়ে নিন।', en: 'Privacy, Terms, Refund — the text of the /legal pages. Have a lawyer check changes before you publish.' } },
     { id: 'M19', path: '/media', label: { bn: 'মিডিয়া', en: 'Media library' }, icon: 'Images' },
   ] },
   { id: 'system', label: { bn: 'সিস্টেম', en: 'System' }, modules: [

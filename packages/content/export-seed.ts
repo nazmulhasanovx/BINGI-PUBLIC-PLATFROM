@@ -20,6 +20,7 @@ import * as solutions from '../../website/src/data/solutions'
 import * as trust from '../../website/src/data/trust'
 import * as seo from '../../website/src/data/seo'
 import * as stories from '../../website/src/data/stories'
+import * as legal from '../../website/src/data/legal'
 
 const here = dirname(fileURLToPath(import.meta.url))
 const registry = JSON.parse(readFileSync(resolve(here, 'types.json'), 'utf8'))
@@ -35,6 +36,7 @@ const values: Record<string, unknown> = {
   customer_story: stories.samples.map((x) => ({ ...x, _visible: false })),
   blog_post: blog.posts, help_category: help.categories, help_article: help.articles, whats_new: help.whatsNew,
   doc_page: docs.docs, faq: faqs.faqs, changelog: changelog.changes, career_team: careers.roles, solution: solutions.solutions,
+  legal_page: legal.legalPages,
 }
 
 let n = 0
