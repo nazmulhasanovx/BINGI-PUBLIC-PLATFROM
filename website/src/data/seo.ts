@@ -34,7 +34,7 @@ Object.assign(seo, {
   '/blog/more-direct-bookings': { title: '6 simple ways to get more direct bookings — BinGi', description: 'Bookings from your own website cost less in commission — start with these six things.' },
   '/customers': { title: 'Customer stories — BinGi', description: 'Hotels that run on BinGi, in their own words — coming soon.' },
   '/changelog': { title: 'What’s new — BinGi', description: 'What shipped in BinGi, what’s in testing and what’s next.' },
-  '/marketplace': { title: 'BinGi Marketplace — guests find you, bookings land in your HMS', description: 'How the BinGi Marketplace works: guests search and book on bingi.app and the Guest App, you get listed in 4 steps, commission only on marketplace bookings.' },
+  '/marketplace': { title: 'BinGi Marketplace — guests find you, bookings land in your HMS', description: 'How the BinGi Marketplace works: guests search and book on bingi.com.bd and the Guest App, you get listed in 4 steps, commission only on marketplace bookings.' },
   '/partners': { title: 'Marketplace & partners — BinGi', description: 'List your property on the BinGi Marketplace. OTA and payment integrations coming soon.' },
   '/careers': { title: 'Careers at NEONECY — BinGi', description: 'Join the team building BinGi hotel software in Dhaka.' },
 })

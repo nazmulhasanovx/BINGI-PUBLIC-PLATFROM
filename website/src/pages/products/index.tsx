@@ -33,7 +33,7 @@ const platforms: Platform[] = [
     ] },
   { id: 'guest', device: 'phone', media: 'platformGuest', tab: { bn: 'গেস্ট অ্যাপ', en: 'Guest App' },
     title: { bn: 'গেস্ট অ্যাপ ও মার্কেটপ্লেস', en: 'Guest App & Marketplace' },
-    lead: { bn: 'গেস্ট bingi.app-এ হোটেল খুঁজে সরাসরি বুক করে।', en: 'Guests find hotels on bingi.app and book directly.' },
+    lead: { bn: 'গেস্ট bingi.com.bd-এ হোটেল খুঁজে সরাসরি বুক করে।', en: 'Guests find hotels on bingi.com.bd and book directly.' },
     features: [
       { bn: 'হোটেল ও রুম খোঁজা', en: 'Discover hotels and rooms' },
       { bn: 'পুরো বা আংশিক পেমেন্টে বুকিং', en: 'Book with full or partial payment' },
