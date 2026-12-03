@@ -82,7 +82,7 @@ export const docs: DocPage[] = pick('docs', [
     summary: 'Create an account, set up your property and rooms, then go live.',
     sections: [
       { heading: 'Create your account', steps: [
-        'Go to hms.bingi.app/register.',
+        'Go to hms.bingi.com.bd/register.',
         'Sign up with your phone number or email and confirm the one-time code (OTP).',
         'Choose your property type and set up your property: name, place, rooms and prices.',
         'Set check-in / check-out times and the payment methods you accept.',
@@ -94,7 +94,7 @@ export const docs: DocPage[] = pick('docs', [
         'At least one payment method.',
         'Website published (Website Management › Publishing).',
       ] },
-      { heading: 'Log in later', text: 'hms.bingi.app/login — phone or email with your password, or a one-time code.' },
+      { heading: 'Log in later', text: 'hms.bingi.com.bd/login — phone or email with your password, or a one-time code.' },
     ],
     fixes: [
       { symptom: 'I did not receive the OTP code', causes: ['Wrong phone number or email', 'SMS delayed by the operator', 'Code expired'], steps: ['Check the number/email you typed.', 'Wait one minute, then tap “Resend”.', 'Check spam for email codes.', 'Still nothing: contact support with the number you used (not the code).'] },
@@ -107,9 +107,9 @@ export const docs: DocPage[] = pick('docs', [
     summary: 'Several apps share the same data. Change something once and it changes everywhere.',
     sections: [
       { heading: 'Platforms', table: { head: ['Platform', 'For', 'Where', 'Status'], rows: [
-        ['BinGi HMS Web', 'Owners, managers, reception', 'hms.bingi.app', 'Live'],
+        ['BinGi HMS Web', 'Owners, managers, reception', 'hms.bingi.com.bd', 'Live'],
         ['HMS Mobile', 'Staff on the move (role-wise tabs)', 'Phone app', '—'],
-        ['Guest App + BinGi Marketplace', 'Guests: find, book, chat', 'bingi.app', 'Marketplace web live'],
+        ['Guest App + BinGi Marketplace', 'Guests: find, book, chat', 'bingi.com.bd', 'Marketplace web live'],
         ['Hotel website (themes)', 'Your own website with booking engine', 'Your domain', 'Live; new theme collection rolling out'],
         ['Super Admin', 'BinGi team (approvals, plans, payouts, support)', 'Internal', 'Internal'],
         ['BinGi AI', 'An assistant that answers questions and drafts work', 'Local app on your computer (beta)', 'Beta — by invitation'],
@@ -484,7 +484,7 @@ export const docs: DocPage[] = pick('docs', [
       ['Outlet', 'A restaurant, bar, café or similar point of sale'],
       ['Store', 'A place where stock is kept'],
       ['Cashbox', 'The cash drawer and its daily open/close'],
-      ['Marketplace', 'bingi.app, where guests find and book properties'],
+      ['Marketplace', 'bingi.com.bd, where guests find and book properties'],
       ['Booking engine', 'The booking part of your own website'],
       ['OTA', 'Online travel agency (for example Booking.com) — channel manager coming soon'],
       ['Activation', 'One-time fee when starting a plan'],

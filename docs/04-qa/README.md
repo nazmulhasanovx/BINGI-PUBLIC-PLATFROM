@@ -30,7 +30,7 @@ Automated checks (Playwright, headless Chrome):
 - বাংলা: toggle works, choice kept after reload, no hydration errors on any page, no overflow at 390 px.
 - Reduced motion: 0 elements left hidden in view.
 - Keyboard: focus ring visible on every stop (skip link → logo → nav → language → sign in → get started).
-- Links: 0 broken internal links. External: bingi.app, hms.bingi.app/login, /register, WhatsApp, phone.
+- Links: 0 broken internal links. External: bingi.com.bd, hms.bingi.com.bd/login, /register, WhatsApp, phone.
 - Pricing maths matches the v4 sheet (10 rooms · 12 months: ৳2,700 / ৳4,500 / ৳10,440).
 - Demo form: required-field errors, phone validation, success bubble with WhatsApp send.
 

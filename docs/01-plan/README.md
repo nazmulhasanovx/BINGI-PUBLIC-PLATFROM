@@ -44,7 +44,7 @@ Ad / Google / Facebook
   ↓
 Home → Products or Pricing
   ↓
-Get started → hms.bingi.app/register (onboarding)
+Get started → hms.bingi.com.bd/register (onboarding)
 Side paths: Book a demo → WhatsApp (later: lead API → NEC TEAM)
             Help center (same articles as in-app "? Help", later)
 ```

@@ -117,7 +117,7 @@
    {
     "heading": "Create your account",
     "steps": [
-     "Go to hms.bingi.app/register.",
+     "Go to hms.bingi.com.bd/register.",
      "Sign up with your phone number or email and confirm the one-time code (OTP).",
      "Choose your property type and set up your property: name, place, rooms and prices.",
      "Set check-in / check-out times and the payment methods you accept."
@@ -136,7 +136,7 @@
    },
    {
     "heading": "Log in later",
-    "text": "hms.bingi.app/login — phone or email with your password, or a one-time code."
+    "text": "hms.bingi.com.bd/login — phone or email with your password, or a one-time code."
    }
   ],
   "fixes": [
@@ -186,7 +186,7 @@
       [
        "BinGi HMS Web",
        "Owners, managers, reception",
-       "hms.bingi.app",
+       "hms.bingi.com.bd",
        "Live"
       ],
       [
@@ -198,7 +198,7 @@
       [
        "Guest App + BinGi Marketplace",
        "Guests: find, book, chat",
-       "bingi.app",
+       "bingi.com.bd",
        "Marketplace web live"
       ],
       [
@@ -1728,7 +1728,7 @@
       ],
       [
        "Marketplace",
-       "bingi.app, where guests find and book properties"
+       "bingi.com.bd, where guests find and book properties"
       ],
       [
        "Booking engine",
