@@ -35,7 +35,7 @@ const steps: { title: L; text: L }[] = [
   { title: { bn: 'অ্যাকাউন্ট খুলুন', en: 'Create your account' }, text: { bn: 'প্রপার্টি সেটআপ করুন — রুম, দাম আর ছবি।', en: 'Set up your property — rooms, prices and photos.' } },
   { title: { bn: 'মার্কেটপ্লেসে যোগ দিতে অনুরোধ', en: 'Request marketplace access' }, text: { bn: 'HMS-এ বুকিং চ্যানেল থেকে “BinGi Marketplace” চালু করার অনুরোধ পাঠান।', en: 'In HMS, request “BinGi Marketplace” from your booking channels.' } },
   { title: { bn: 'BinGi যাচাই করে', en: 'BinGi reviews it' }, text: { bn: 'প্রপার্টি ও রুম দেখে অনুমোদন দেওয়া হয়।', en: 'We check the property and rooms, then approve.' } },
-  { title: { bn: 'bingi.app-এ লাইভ', en: 'Live on bingi.app' }, text: { bn: 'অনুমোদিত, আসল ছবিসহ রুমগুলো গেস্টরা দেখতে পায়।', en: 'Approved rooms with real photos become visible to guests.' } },
+  { title: { bn: 'bingi.com.bd-এ লাইভ', en: 'Live on bingi.com.bd' }, text: { bn: 'অনুমোদিত, আসল ছবিসহ রুমগুলো গেস্টরা দেখতে পায়।', en: 'Approved rooms with real photos become visible to guests.' } },
 ]
 
 const tips: { icon: typeof Camera; text: L }[] = [
@@ -64,11 +64,11 @@ export default function Marketplace() {
               <mark>{t({ bn: 'বুকিং আসে আপনার HMS-এ।', en: 'Bookings land in your HMS.' })}</mark>
             </h1>
             <p className="lead mt-5 max-w-[540px]">
-              {t({ bn: 'bingi.app আর BinGi Guest App-এ গেস্টরা হোটেল খোঁজে, প্রশ্ন করে আর বুক করে। সবকিছু আসে আপনার একই ক্যালেন্ডারে।', en: 'On bingi.app and the BinGi Guest App, guests search, ask questions and book. Everything lands in the same calendar you already use.' })}
+              {t({ bn: 'bingi.com.bd আর BinGi Guest App-এ গেস্টরা হোটেল খোঁজে, প্রশ্ন করে আর বুক করে। সবকিছু আসে আপনার একই ক্যালেন্ডারে।', en: 'On bingi.com.bd and the BinGi Guest App, guests search, ask questions and book. Everything lands in the same calendar you already use.' })}
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a href={site.hmsRegister} className="btn-primary h-12 px-6">{t({ bn: 'প্রপার্টি লিস্ট করুন', en: 'List your property' })}</a>
-              <a href={site.marketplace} target="_blank" rel="noreferrer" className="btn-ghost h-12 px-6">{t({ bn: 'bingi.app দেখুন', en: 'Visit bingi.app' })}</a>
+              <a href={site.marketplace} target="_blank" rel="noreferrer" className="btn-ghost h-12 px-6">{t({ bn: 'bingi.com.bd দেখুন', en: 'Visit bingi.com.bd' })}</a>
             </div>
           </div>
           <div className="relative mx-auto w-[min(300px,72vw)]">
@@ -192,7 +192,7 @@ export default function Marketplace() {
           <div className="flex items-center gap-2"><ShieldCheck className="size-5 text-brand" aria-hidden="true" /><h2 className="text-[20px] font-semibold tracking-tight">{t({ bn: 'এখন কী আছে, কী আসছে', en: 'What is ready, what is coming' })}</h2></div>
           <ul className="mt-6 grid gap-4 md:grid-cols-2">
             {([
-              ['live', { bn: 'bingi.app ওয়েব মার্কেটপ্লেস', en: 'bingi.app web marketplace' }],
+              ['live', { bn: 'bingi.com.bd ওয়েব মার্কেটপ্লেস', en: 'bingi.com.bd web marketplace' }],
               [platformStatus.guest, { bn: 'BinGi Guest App (iOS / Android)', en: 'BinGi Guest App (iOS / Android)' }],
               [statusOf('payments'), { bn: 'BinGi দিয়ে অনলাইন পেমেন্ট', en: 'Online payment through BinGi' }],
               [statusOf('ota'), { bn: 'Booking.com, Agoda-র মতো OTA সংযোগ', en: 'OTA connections like Booking.com and Agoda' }],
