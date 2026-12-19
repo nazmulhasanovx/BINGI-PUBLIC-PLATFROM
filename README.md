@@ -1,26 +1,26 @@
 # BinGi Public Platform
 
-Public website for **BinGi Hotel Management Technology** — `technology.bingi.com.bd`.
-Small site (8 screens), every key fact present: products, live status, pricing, help, contact.
+Public website, admin panel and API for **BinGi Hotel Management Technology** — `technology.bingi.com.bd`.
 
-```
-BINGI-PUBLIC-PLATFROM/
-├── docs/
-│   ├── 01-plan/          what we build and why (sitemap, flow, decisions, open items)
-│   ├── 02-ui-ux/         design system, layout, motion, device frames, media slots, a11y
-│   ├── 03-technology/    stack, folder map, data sources, build & deploy, handoff
-│   ├── 04-qa/            test log (one line per check)
-│   ├── 05-admin/         admin panel + backend: plan, architecture, API, content types, deploy
-│   └── adr/              decisions (one file each)
-├── website/              public site — React app (Vite + TypeScript + Tailwind)
-├── admin/                admin panel — React app (same UI tokens)
-├── api/                  backend — Laravel 12 (content, leads, visitors, SEO, publish)
-├── packages/content/     content types + JSON Schema + seed (shared by api, admin, website)
-├── theme-demos/          live demos of the hotel website themes
-└── motion/               Remotion videos used on the site
-```
+**New developer? Read [DEVELOPER.md](DEVELOPER.md) first** — it says what each part is, how to run it, what is live and what is left.
 
-**Server-এ বসাতে:** [SETUP.md](SETUP.md) (ধাপে ধাপে, বাংলায়)
+## The three parts
+
+| Part | Folder | Stack | Start here |
+|---|---|---|---|
+| **Frontend** (public site) | [`website/`](website/) | React 19, Vite, TypeScript, Tailwind v4 | [website/README.md](website/README.md) |
+| **Admin** (content panel) | [`admin/`](admin/) | React 19, Vite, TypeScript, Tailwind v4 | [admin/README.md](admin/README.md) |
+| **Backend** (API) | [`api/`](api/) | Laravel 12, Sanctum, Pest · SQLite locally, MySQL in production | [api/README.md](api/README.md) |
+
+Shared and supporting folders:
+
+| Folder | What |
+|---|---|
+| [`packages/content/`](packages/content/) | The one place content shape is defined (types, seed). Read by all three parts. |
+| [`docs/`](docs/) | Plan, UI/UX, technology, QA log, admin + backend docs, decisions (ADR) |
+| [`theme-demos/`](theme-demos/) | Live demos of the hotel website themes |
+| [`motion/`](motion/) | Remotion sources of the short videos used on the site |
+| [`.github/workflows/`](.github/workflows/) | `ci.yml` (tests on every push/PR) · `site-build.yml` (rebuild the site after Publish) |
 
 ## Run everything (site + admin + API)
 
@@ -30,30 +30,20 @@ git checkout develop
 ```
 Admin http://localhost:5174 (owner@bingi.local / bingi-local-1234) · Site http://localhost:5173 · API http://localhost:8000
 
-## Run the site only
+## Where to read more
 
-```bash
-cd website
-npm install
-npm run dev            # http://localhost:5173
-npm run build          # production build → website/dist (clean URLs)
-npm run build:preview  # one self-contained HTML → website/dist-preview/index.html
-```
+| Question | Doc |
+|---|---|
+| What is live, what is left, who decides what | [DEVELOPER.md](DEVELOPER.md) |
+| Branches, PR rules, checks before a PR | [CONTRIBUTING.md](CONTRIBUTING.md) |
+| Server setup, step by step (Bangla) | [SETUP.md](SETUP.md) |
+| How admin, API, snapshot and site fit together | [docs/05-admin/ARCHITECTURE.md](docs/05-admin/ARCHITECTURE.md) |
+| Every endpoint | [docs/05-admin/API.md](docs/05-admin/API.md) |
+| Every content type and where the site uses it | [docs/05-admin/CONTENT_TYPES.md](docs/05-admin/CONTENT_TYPES.md) |
+| Deploy and env vars | [docs/05-admin/DEPLOY.md](docs/05-admin/DEPLOY.md) |
+| Design system, motion, accessibility | [docs/02-ui-ux/README.md](docs/02-ui-ux/README.md) |
+| Why things are the way they are | [docs/adr/](docs/adr/) |
 
 ## Edit content without touching code
 
-Use the admin panel (`admin/`, see [docs/05-admin](docs/05-admin/README.md)). Until it is deployed, the files below are the fallback the site builds from.
-
-### Fallback files
-
-| What | File |
-|---|---|
-| Prices (per room), plans, booking fees, activation, offers | `website/src/data/pricing.ts` |
-| Live / Coming Soon status of every module | `website/src/data/status.ts` |
-| GIF / video / screenshot slots | `website/src/data/media.ts` + files in `website/public/media/` |
-| Help articles, categories, What's new | `website/src/data/help.ts` |
-| Phone, address, links | `website/src/data/site.ts` |
-
-Status: v0.1 — 9 Nov 2026. Open decisions in [docs/01-plan](docs/01-plan/README.md#open-decisions).
-
-Branches and PR rules: [CONTRIBUTING.md](CONTRIBUTING.md).
+Use the admin panel. The files in `website/src/data/` are only the fallback the site builds from when nothing is published for that key — see [website/README.md](website/README.md#content).
